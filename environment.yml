@@ -1,0 +1,33 @@
+name: pa-maier
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.9
+  - numpy
+  - pandas
+  - scikit-learn
+  - spacy
+  - statsmodels
+  - matplotlib
+  - pip
+  - pip:
+      - apple-music-python
+      - tqdm
+      - python-dotenv
+      - lingua-language-detector
+      - lingua
+      - ijson
+      - mysql-connector-python
+      - spacy-langdetect
+      - spacy_fastlang
+      - langdetect
+      - langid
+      - requests
+      - pymongo
+      - iso639-lang
+      - fasttext
+      - gcld3
+      - python-dotenv
+      - lingua-language-detector
+      - ijson

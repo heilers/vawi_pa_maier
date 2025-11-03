@@ -1,0 +1,30 @@
+{
+  "python": "3.9.23",
+  "platform": "macOS-15.6.1-arm64-arm-64bit",
+  "numpy": "2.0.2",
+  "pandas": "2.3.1",
+  "matplotlib": "3.9.4",
+  "sklearn": "1.6.1",
+  "statsmodels": "0.14.5",
+  "RANDOM_STATE": 42,
+  "BIN_EDGES": [
+    0.0,
+    0.1,
+    0.2,
+    0.30000000000000004,
+    0.4,
+    0.5,
+    0.6000000000000001,
+    0.7000000000000001,
+    0.8,
+    0.9,
+    1.0
+  ],
+  "MODELS": [
+    "lingua",
+    "fasttext",
+    "langdetect",
+    "langid",
+    "cld3"
+  ]
+}

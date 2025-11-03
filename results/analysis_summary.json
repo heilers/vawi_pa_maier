@@ -1,0 +1,18 @@
+{
+  "outputs": {
+    "summary_overall_pretty": "results/csv/summary_overall_pretty.csv",
+    "overall_metrics_raw": "results/csv/overall_metrics_raw.csv",
+    "metrics_by_status": "results/csv/metrics_by_status.csv",
+    "mcnemar_pairwise": "results/csv/mcnemar_pairwise.csv",
+    "metrics_per_language": "results/csv/metrics_per_language.csv",
+    "calibration_analysis": "results/csv/calibration_analysis.csv",
+    "plots": {
+      "accuracy_overall": "results/plots/accuracy_overall.png",
+      "accuracy_by_status": "results/plots/accuracy_by_status.png",
+      "confusion_dir": "results/plots/confusion",
+      "confusion_combined": "results/plots/confusion/confusion_combined.png",
+      "reliability_dir": "results/plots/reliability",
+      "reliability_combined": "results/plots/reliability/reliability_combined.png"
+    }
+  }
+}

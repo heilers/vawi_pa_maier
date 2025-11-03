@@ -1,0 +1,6 @@
+Model,Average deviation (|y–x|),Overconfident bins,Underconfident bins,Proportion overconfident,Proportion underconfident,Total number of bins
+lingua,0.29814714709999995,1,9,0.1,0.9,10
+fasttext,0.11692865236666668,0,10,0.0,1.0,10
+langdetect,0.3365644400000001,8,0,1.0,0.0,8
+langid,0.2790946743333333,8,1,0.8888888888888888,0.1111111111111111,9
+cld3,0.4383142613333333,9,0,1.0,0.0,9
